@@ -46535,37 +46535,3 @@ __pycache__/
 *$py.class
 *.so
 .Python
-env/
-venv/
-.venv/
-ENV/
-build/
-dist/
-.env
-.env.*
-!.env.example
-*.sqlite3
-*.db
-data/*.db
-
-# ==========================
-# Node (Frontend) - Ignore
-# ==========================
-node_modules/
-dist/
-dist-ssr/
-*.local
-.env.local
-.env.*.local
-.vite/
-
-# ==========================
-# IDEs & Editors
-# ==========================
-.vscode/
-.idea/
-*.swp
-*.swo
-.DS_Store
-Thumbs.db
-
